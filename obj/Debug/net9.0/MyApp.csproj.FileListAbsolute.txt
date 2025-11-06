@@ -1,0 +1,15 @@
+/Users/fidanmammadova/Desktop/MyApp/bin/Debug/net9.0/MyApp
+/Users/fidanmammadova/Desktop/MyApp/bin/Debug/net9.0/MyApp.deps.json
+/Users/fidanmammadova/Desktop/MyApp/bin/Debug/net9.0/MyApp.runtimeconfig.json
+/Users/fidanmammadova/Desktop/MyApp/bin/Debug/net9.0/MyApp.dll
+/Users/fidanmammadova/Desktop/MyApp/bin/Debug/net9.0/MyApp.pdb
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.AssemblyInfoInputs.cache
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.AssemblyInfo.cs
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.csproj.CoreCompileInputs.cache
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.dll
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/refint/MyApp.dll
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.pdb
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.genruntimeconfig.cache
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/ref/MyApp.dll
+/Users/fidanmammadova/Desktop/MyApp/obj/Debug/net9.0/MyApp.sourcelink.json
